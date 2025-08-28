@@ -1,0 +1,501 @@
+Region,Source_ID,Source_System,Source_Table,Target_ID,Target_System,Target_Table,Transformation
+APAC,SYS08,SIEMSystem,siem_alerts,SYS02,ReportingApp,dl_balance,Alert aggregation
+NAM,SYS05,DataWarehouse,gl_alerts,SYS07,DataLake,ai_trade,Summation
+NAM,SYS06,CRMSystem,siem_ledger,SYS04,AIModelStore,crm_features,Data type normalization
+EMEA,SYS05,DataWarehouse,dl_balance,SYS08,SIEMSystem,rpt_features,Outlier removal
+EMEA,SYS05,DataWarehouse,siem_rates,SYS06,CRMSystem,ai_alerts,FX rate mapping
+EMEA,SYS07,DataLake,ti_ledger,SYS05,DataWarehouse,rpt_clients,Pivot transformation
+EMEA,SYS08,SIEMSystem,crm_balance,SYS04,AIModelStore,gl_balance,Outlier removal
+APAC,SYS07,DataLake,dw_balance,SYS01,RiskStore,ti_trade,Anomaly detection
+APAC,SYS06,CRMSystem,dl_clients,SYS00,Oracle_GL,dw_alerts,Summation
+APAC,SYS06,CRMSystem,ai_trade,SYS05,DataWarehouse,rpt_features,Alert aggregation
+Global,SYS06,CRMSystem,siem_clients,SYS01,RiskStore,ti_trade,Client segmentation
+APAC,SYS07,DataLake,ti_features,SYS04,AIModelStore,dw_ledger,Summation
+LATAM,SYS01,RiskStore,ti_clients,SYS07,DataLake,ai_clients,Currency conversion
+APAC,SYS09,ThreatIntel,rm_alerts,SYS07,DataLake,dl_balance,Feature engineering
+Global,SYS02,ReportingApp,an_trade,SYS04,AIModelStore,dw_events,Client segmentation
+APAC,SYS00,Oracle_GL,siem_alerts,SYS01,RiskStore,rm_alerts,Currency conversion
+Global,SYS00,Oracle_GL,crm_rates,SYS04,AIModelStore,ai_features,Currency conversion
+EMEA,SYS02,ReportingApp,crm_clients,SYS09,ThreatIntel,ti_logs,Outlier removal
+APAC,SYS03,AnalyticsApp,ai_features,SYS06,CRMSystem,siem_entries,FX rate mapping
+APAC,SYS02,ReportingApp,ai_logs,SYS00,Oracle_GL,rpt_features,Enrichment with CRM data
+Global,SYS03,AnalyticsApp,dw_rates,SYS00,Oracle_GL,crm_balance,Log parsing & filtering
+LATAM,SYS02,ReportingApp,siem_features,SYS06,CRMSystem,rpt_logs,Data type normalization
+NAM,SYS00,Oracle_GL,gl_trade,SYS03,AnalyticsApp,dw_entries,Enrichment with CRM data
+NAM,SYS01,RiskStore,ai_clients,SYS02,ReportingApp,ti_ledger,Summation
+Global,SYS06,CRMSystem,crm_alerts,SYS04,AIModelStore,dl_events,Alert aggregation
+LATAM,SYS05,DataWarehouse,siem_clients,SYS00,Oracle_GL,an_entries,Alert aggregation
+Global,SYS05,DataWarehouse,rm_logs,SYS04,AIModelStore,rm_events,Enrichment with CRM data
+Global,SYS00,Oracle_GL,dw_alerts,SYS01,RiskStore,ai_balance,Pivot transformation
+Global,SYS02,ReportingApp,rpt_features,SYS00,Oracle_GL,siem_trade,Currency conversion
+APAC,SYS06,CRMSystem,an_rates,SYS00,Oracle_GL,gl_ledger,Outlier removal
+Global,SYS00,Oracle_GL,ai_alerts,SYS03,AnalyticsApp,ai_clients,Currency conversion
+Global,SYS00,Oracle_GL,ai_entries,SYS04,AIModelStore,gl_logs,Pivot transformation
+APAC,SYS05,DataWarehouse,dl_clients,SYS06,CRMSystem,ti_clients,Alert aggregation
+Global,SYS02,ReportingApp,rpt_events,SYS01,RiskStore,siem_clients,Currency conversion
+Global,SYS04,AIModelStore,rm_entries,SYS07,DataLake,crm_balance,Feature engineering
+EMEA,SYS08,SIEMSystem,ai_clients,SYS09,ThreatIntel,siem_ledger,Pivot transformation
+EMEA,SYS09,ThreatIntel,ti_alerts,SYS00,Oracle_GL,ai_ledger,Data type normalization
+EMEA,SYS06,CRMSystem,ai_logs,SYS08,SIEMSystem,siem_alerts,Data type normalization
+APAC,SYS00,Oracle_GL,ai_logs,SYS06,CRMSystem,crm_ledger,Currency conversion
+EMEA,SYS05,DataWarehouse,siem_entries,SYS01,RiskStore,gl_trade,Currency conversion
+Global,SYS09,ThreatIntel,gl_rates,SYS06,CRMSystem,ai_entries,Currency conversion
+Global,SYS04,AIModelStore,ai_balance,SYS07,DataLake,crm_entries,Anomaly detection
+LATAM,SYS02,ReportingApp,siem_alerts,SYS03,AnalyticsApp,gl_alerts,Feature engineering
+NAM,SYS00,Oracle_GL,crm_entries,SYS03,AnalyticsApp,crm_alerts,Currency conversion
+LATAM,SYS08,SIEMSystem,rpt_ledger,SYS09,ThreatIntel,ti_ledger,Outlier removal
+APAC,SYS08,SIEMSystem,gl_logs,SYS03,AnalyticsApp,rm_rates,Pivot transformation
+EMEA,SYS05,DataWarehouse,an_ledger,SYS02,ReportingApp,siem_clients,Data type normalization
+NAM,SYS04,AIModelStore,dw_trade,SYS01,RiskStore,dl_alerts,Data deduplication
+EMEA,SYS03,AnalyticsApp,rm_alerts,SYS01,RiskStore,rm_rates,Client segmentation
+LATAM,SYS07,DataLake,dw_ledger,SYS00,Oracle_GL,siem_alerts,Threat scoring algorithm
+Global,SYS05,DataWarehouse,siem_logs,SYS04,AIModelStore,ti_ledger,Anomaly detection
+EMEA,SYS01,RiskStore,rm_events,SYS06,CRMSystem,crm_trade,Threat scoring algorithm
+LATAM,SYS09,ThreatIntel,rpt_trade,SYS03,AnalyticsApp,ai_clients,Anomaly detection
+EMEA,SYS01,RiskStore,ai_trade,SYS04,AIModelStore,siem_logs,Currency conversion
+NAM,SYS02,ReportingApp,rpt_features,SYS04,AIModelStore,ti_entries,Data deduplication
+EMEA,SYS02,ReportingApp,an_events,SYS08,SIEMSystem,ti_ledger,Threat scoring algorithm
+APAC,SYS09,ThreatIntel,dl_balance,SYS05,DataWarehouse,dl_logs,Client segmentation
+APAC,SYS09,ThreatIntel,ti_events,SYS06,CRMSystem,gl_logs,Client segmentation
+NAM,SYS02,ReportingApp,dl_balance,SYS08,SIEMSystem,siem_ledger,Data deduplication
+NAM,SYS01,RiskStore,an_rates,SYS02,ReportingApp,rpt_events,Feature engineering
+EMEA,SYS01,RiskStore,siem_events,SYS07,DataLake,dl_clients,Client segmentation
+EMEA,SYS00,Oracle_GL,crm_entries,SYS09,ThreatIntel,siem_entries,Client segmentation
+Global,SYS01,RiskStore,rpt_ledger,SYS06,CRMSystem,dl_alerts,Currency conversion
+EMEA,SYS05,DataWarehouse,dl_ledger,SYS07,DataLake,rm_balance,Currency conversion
+Global,SYS06,CRMSystem,dw_clients,SYS07,DataLake,an_rates,Currency conversion
+Global,SYS07,DataLake,gl_balance,SYS04,AIModelStore,ai_ledger,Pivot transformation
+APAC,SYS03,AnalyticsApp,siem_rates,SYS02,ReportingApp,siem_trade,Feature engineering
+LATAM,SYS03,AnalyticsApp,gl_rates,SYS06,CRMSystem,rm_rates,Log parsing & filtering
+LATAM,SYS04,AIModelStore,crm_entries,SYS06,CRMSystem,dl_logs,Outlier removal
+LATAM,SYS05,DataWarehouse,gl_rates,SYS00,Oracle_GL,an_trade,Pivot transformation
+APAC,SYS06,CRMSystem,siem_balance,SYS04,AIModelStore,ai_alerts,Summation
+APAC,SYS02,ReportingApp,dw_features,SYS01,RiskStore,dl_trade,Data type normalization
+EMEA,SYS03,AnalyticsApp,rpt_clients,SYS09,ThreatIntel,an_alerts,Data type normalization
+Global,SYS09,ThreatIntel,siem_logs,SYS05,DataWarehouse,dw_entries,Outlier removal
+EMEA,SYS04,AIModelStore,siem_logs,SYS07,DataLake,crm_entries,Client segmentation
+APAC,SYS00,Oracle_GL,rm_features,SYS02,ReportingApp,rm_logs,Feature engineering
+NAM,SYS08,SIEMSystem,ti_ledger,SYS01,RiskStore,an_trade,Anomaly detection
+Global,SYS01,RiskStore,dw_events,SYS04,AIModelStore,rm_trade,Data type normalization
+APAC,SYS02,ReportingApp,rm_balance,SYS09,ThreatIntel,ai_clients,Enrichment with CRM data
+APAC,SYS09,ThreatIntel,ai_entries,SYS05,DataWarehouse,dl_clients,Data type normalization
+Global,SYS06,CRMSystem,ti_logs,SYS04,AIModelStore,siem_clients,Log parsing & filtering
+APAC,SYS08,SIEMSystem,ai_logs,SYS09,ThreatIntel,an_logs,Enrichment with CRM data
+Global,SYS04,AIModelStore,crm_ledger,SYS07,DataLake,rpt_entries,Alert aggregation
+APAC,SYS02,ReportingApp,rm_features,SYS08,SIEMSystem,an_logs,Outlier removal
+LATAM,SYS00,Oracle_GL,ai_ledger,SYS01,RiskStore,dl_logs,Pivot transformation
+EMEA,SYS00,Oracle_GL,ti_alerts,SYS06,CRMSystem,ti_trade,Currency conversion
+APAC,SYS03,AnalyticsApp,gl_rates,SYS04,AIModelStore,an_balance,FX rate mapping
+EMEA,SYS06,CRMSystem,ai_events,SYS09,ThreatIntel,rpt_rates,Feature engineering
+APAC,SYS07,DataLake,dl_ledger,SYS03,AnalyticsApp,rm_rates,Client segmentation
+LATAM,SYS05,DataWarehouse,an_events,SYS09,ThreatIntel,siem_alerts,Enrichment with CRM data
+Global,SYS08,SIEMSystem,crm_rates,SYS09,ThreatIntel,rpt_trade,Anomaly detection
+Global,SYS08,SIEMSystem,crm_alerts,SYS05,DataWarehouse,rpt_alerts,Currency conversion
+EMEA,SYS02,ReportingApp,dw_clients,SYS03,AnalyticsApp,an_clients,Data type normalization
+Global,SYS08,SIEMSystem,ti_trade,SYS03,AnalyticsApp,an_trade,Data type normalization
+NAM,SYS05,DataWarehouse,ti_alerts,SYS03,AnalyticsApp,an_features,Pivot transformation
+Global,SYS09,ThreatIntel,crm_features,SYS04,AIModelStore,dl_balance,Threat scoring algorithm
+NAM,SYS05,DataWarehouse,ai_features,SYS00,Oracle_GL,rm_balance,Pivot transformation
+Global,SYS00,Oracle_GL,rm_balance,SYS07,DataLake,rpt_entries,Threat scoring algorithm
+EMEA,SYS01,RiskStore,crm_rates,SYS07,DataLake,an_features,Summation
+APAC,SYS00,Oracle_GL,dl_features,SYS09,ThreatIntel,ai_alerts,Data type normalization
+EMEA,SYS00,Oracle_GL,dw_logs,SYS01,RiskStore,an_features,Feature engineering
+LATAM,SYS01,RiskStore,siem_trade,SYS09,ThreatIntel,rpt_balance,Feature engineering
+LATAM,SYS05,DataWarehouse,dl_clients,SYS02,ReportingApp,dw_balance,Threat scoring algorithm
+EMEA,SYS03,AnalyticsApp,dl_events,SYS04,AIModelStore,ti_rates,Alert aggregation
+APAC,SYS07,DataLake,ai_ledger,SYS02,ReportingApp,crm_features,FX rate mapping
+EMEA,SYS07,DataLake,an_logs,SYS02,ReportingApp,an_trade,Currency conversion
+APAC,SYS08,SIEMSystem,dw_ledger,SYS01,RiskStore,ti_rates,Currency conversion
+APAC,SYS06,CRMSystem,dl_events,SYS04,AIModelStore,siem_events,Summation
+Global,SYS02,ReportingApp,rpt_ledger,SYS04,AIModelStore,rm_features,Enrichment with CRM data
+APAC,SYS03,AnalyticsApp,rpt_rates,SYS04,AIModelStore,ai_balance,Currency conversion
+NAM,SYS03,AnalyticsApp,rpt_balance,SYS04,AIModelStore,siem_rates,Pivot transformation
+NAM,SYS07,DataLake,gl_entries,SYS04,AIModelStore,ai_alerts,Outlier removal
+Global,SYS05,DataWarehouse,dw_balance,SYS04,AIModelStore,ai_logs,FX rate mapping
+APAC,SYS09,ThreatIntel,crm_entries,SYS06,CRMSystem,crm_events,Data deduplication
+NAM,SYS00,Oracle_GL,an_ledger,SYS04,AIModelStore,an_features,Currency conversion
+LATAM,SYS00,Oracle_GL,crm_alerts,SYS01,RiskStore,crm_trade,Client segmentation
+LATAM,SYS06,CRMSystem,dw_clients,SYS04,AIModelStore,rpt_rates,Log parsing & filtering
+APAC,SYS03,AnalyticsApp,crm_entries,SYS04,AIModelStore,rm_balance,Summation
+Global,SYS07,DataLake,ai_ledger,SYS03,AnalyticsApp,rpt_events,Data type normalization
+Global,SYS07,DataLake,dl_entries,SYS03,AnalyticsApp,rm_rates,FX rate mapping
+EMEA,SYS07,DataLake,siem_ledger,SYS05,DataWarehouse,gl_balance,Threat scoring algorithm
+EMEA,SYS02,ReportingApp,ai_logs,SYS08,SIEMSystem,an_logs,Threat scoring algorithm
+NAM,SYS02,ReportingApp,dl_trade,SYS06,CRMSystem,dw_entries,Currency conversion
+EMEA,SYS02,ReportingApp,ai_logs,SYS07,DataLake,ti_ledger,Data deduplication
+EMEA,SYS06,CRMSystem,dw_alerts,SYS01,RiskStore,ai_balance,Currency conversion
+EMEA,SYS06,CRMSystem,gl_rates,SYS01,RiskStore,rpt_logs,Client segmentation
+LATAM,SYS03,AnalyticsApp,ai_logs,SYS06,CRMSystem,siem_logs,FX rate mapping
+Global,SYS05,DataWarehouse,an_clients,SYS02,ReportingApp,rm_rates,Feature engineering
+APAC,SYS07,DataLake,siem_trade,SYS04,AIModelStore,rpt_features,Data type normalization
+NAM,SYS07,DataLake,crm_rates,SYS04,AIModelStore,rpt_clients,Data deduplication
+NAM,SYS08,SIEMSystem,an_ledger,SYS07,DataLake,ai_trade,Data type normalization
+NAM,SYS00,Oracle_GL,siem_alerts,SYS09,ThreatIntel,dl_rates,Currency conversion
+EMEA,SYS08,SIEMSystem,crm_alerts,SYS04,AIModelStore,dw_alerts,Anomaly detection
+LATAM,SYS08,SIEMSystem,an_alerts,SYS06,CRMSystem,dl_balance,Anomaly detection
+LATAM,SYS04,AIModelStore,ti_clients,SYS00,Oracle_GL,dl_features,FX rate mapping
+LATAM,SYS02,ReportingApp,dw_clients,SYS04,AIModelStore,an_balance,Client segmentation
+EMEA,SYS02,ReportingApp,rm_features,SYS06,CRMSystem,siem_rates,FX rate mapping
+EMEA,SYS07,DataLake,siem_logs,SYS09,ThreatIntel,an_rates,Data deduplication
+LATAM,SYS02,ReportingApp,crm_trade,SYS05,DataWarehouse,rm_trade,Summation
+EMEA,SYS04,AIModelStore,gl_logs,SYS00,Oracle_GL,rpt_logs,Currency conversion
+EMEA,SYS07,DataLake,rpt_ledger,SYS04,AIModelStore,dl_rates,Summation
+LATAM,SYS09,ThreatIntel,dl_events,SYS03,AnalyticsApp,dl_entries,Currency conversion
+LATAM,SYS06,CRMSystem,rm_alerts,SYS07,DataLake,ai_entries,Currency conversion
+NAM,SYS04,AIModelStore,dw_entries,SYS08,SIEMSystem,dw_trade,Summation
+EMEA,SYS05,DataWarehouse,rm_rates,SYS02,ReportingApp,an_events,Pivot transformation
+LATAM,SYS01,RiskStore,an_balance,SYS05,DataWarehouse,dl_alerts,Currency conversion
+Global,SYS08,SIEMSystem,an_alerts,SYS09,ThreatIntel,rpt_alerts,Enrichment with CRM data
+NAM,SYS00,Oracle_GL,gl_events,SYS09,ThreatIntel,gl_trade,Enrichment with CRM data
+NAM,SYS06,CRMSystem,siem_clients,SYS08,SIEMSystem,rpt_features,Currency conversion
+Global,SYS03,AnalyticsApp,rm_entries,SYS09,ThreatIntel,gl_ledger,Alert aggregation
+APAC,SYS08,SIEMSystem,gl_entries,SYS05,DataWarehouse,dw_rates,Currency conversion
+APAC,SYS09,ThreatIntel,dw_clients,SYS05,DataWarehouse,gl_balance,Alert aggregation
+APAC,SYS04,AIModelStore,dw_trade,SYS07,DataLake,an_clients,Enrichment with CRM data
+NAM,SYS07,DataLake,siem_entries,SYS09,ThreatIntel,crm_alerts,Anomaly detection
+EMEA,SYS08,SIEMSystem,ai_alerts,SYS06,CRMSystem,dl_logs,Feature engineering
+NAM,SYS09,ThreatIntel,gl_clients,SYS05,DataWarehouse,gl_alerts,Enrichment with CRM data
+APAC,SYS02,ReportingApp,rpt_trade,SYS09,ThreatIntel,an_entries,Data type normalization
+Global,SYS04,AIModelStore,siem_ledger,SYS01,RiskStore,ai_ledger,Client segmentation
+EMEA,SYS06,CRMSystem,an_trade,SYS09,ThreatIntel,rpt_ledger,Threat scoring algorithm
+LATAM,SYS02,ReportingApp,rm_balance,SYS07,DataLake,dl_balance,Log parsing & filtering
+EMEA,SYS09,ThreatIntel,crm_features,SYS02,ReportingApp,gl_ledger,Outlier removal
+LATAM,SYS02,ReportingApp,dw_entries,SYS04,AIModelStore,rpt_alerts,Data deduplication
+LATAM,SYS07,DataLake,ti_clients,SYS01,RiskStore,rpt_balance,Data type normalization
+EMEA,SYS08,SIEMSystem,rm_clients,SYS00,Oracle_GL,crm_entries,Data deduplication
+APAC,SYS03,AnalyticsApp,siem_logs,SYS04,AIModelStore,rm_rates,Anomaly detection
+Global,SYS01,RiskStore,an_events,SYS09,ThreatIntel,dw_ledger,Outlier removal
+NAM,SYS03,AnalyticsApp,ti_rates,SYS06,CRMSystem,dl_alerts,Pivot transformation
+Global,SYS05,DataWarehouse,dw_rates,SYS06,CRMSystem,rm_alerts,Currency conversion
+EMEA,SYS07,DataLake,rpt_ledger,SYS06,CRMSystem,gl_rates,Alert aggregation
+APAC,SYS07,DataLake,ti_logs,SYS00,Oracle_GL,dw_ledger,Data type normalization
+LATAM,SYS02,ReportingApp,ai_events,SYS09,ThreatIntel,rpt_entries,Anomaly detection
+EMEA,SYS04,AIModelStore,rpt_logs,SYS05,DataWarehouse,an_rates,Data type normalization
+Global,SYS08,SIEMSystem,dw_entries,SYS01,RiskStore,ai_entries,Pivot transformation
+NAM,SYS07,DataLake,dw_events,SYS09,ThreatIntel,crm_trade,Data deduplication
+Global,SYS03,AnalyticsApp,rpt_features,SYS08,SIEMSystem,rm_logs,Currency conversion
+EMEA,SYS08,SIEMSystem,dl_clients,SYS00,Oracle_GL,gl_clients,Currency conversion
+NAM,SYS08,SIEMSystem,gl_logs,SYS05,DataWarehouse,rm_events,Log parsing & filtering
+EMEA,SYS01,RiskStore,rpt_clients,SYS02,ReportingApp,crm_alerts,FX rate mapping
+APAC,SYS02,ReportingApp,dl_logs,SYS09,ThreatIntel,dl_alerts,Feature engineering
+LATAM,SYS06,CRMSystem,an_clients,SYS05,DataWarehouse,an_logs,Enrichment with CRM data
+EMEA,SYS05,DataWarehouse,gl_events,SYS02,ReportingApp,rm_rates,Threat scoring algorithm
+EMEA,SYS01,RiskStore,rpt_clients,SYS03,AnalyticsApp,dw_ledger,FX rate mapping
+LATAM,SYS09,ThreatIntel,ti_ledger,SYS08,SIEMSystem,rpt_ledger,Feature engineering
+APAC,SYS09,ThreatIntel,an_trade,SYS04,AIModelStore,crm_rates,Currency conversion
+Global,SYS09,ThreatIntel,rpt_rates,SYS05,DataWarehouse,an_rates,Pivot transformation
+APAC,SYS04,AIModelStore,crm_events,SYS03,AnalyticsApp,siem_rates,Alert aggregation
+NAM,SYS07,DataLake,rm_alerts,SYS00,Oracle_GL,rpt_features,Outlier removal
+APAC,SYS07,DataLake,rpt_rates,SYS03,AnalyticsApp,siem_clients,Outlier removal
+LATAM,SYS05,DataWarehouse,gl_logs,SYS06,CRMSystem,dl_entries,Alert aggregation
+EMEA,SYS05,DataWarehouse,crm_features,SYS03,AnalyticsApp,an_clients,FX rate mapping
+LATAM,SYS08,SIEMSystem,an_balance,SYS01,RiskStore,siem_trade,Threat scoring algorithm
+EMEA,SYS09,ThreatIntel,rm_balance,SYS01,RiskStore,dl_ledger,Outlier removal
+NAM,SYS04,AIModelStore,ai_features,SYS06,CRMSystem,dl_trade,Enrichment with CRM data
+LATAM,SYS01,RiskStore,ti_trade,SYS07,DataLake,rpt_rates,FX rate mapping
+APAC,SYS00,Oracle_GL,ti_trade,SYS02,ReportingApp,gl_entries,Summation
+APAC,SYS01,RiskStore,rpt_entries,SYS00,Oracle_GL,crm_balance,Client segmentation
+NAM,SYS07,DataLake,ti_features,SYS02,ReportingApp,rpt_clients,Log parsing & filtering
+Global,SYS06,CRMSystem,siem_clients,SYS09,ThreatIntel,dw_features,Outlier removal
+LATAM,SYS00,Oracle_GL,an_events,SYS05,DataWarehouse,dl_features,Data deduplication
+APAC,SYS05,DataWarehouse,siem_trade,SYS07,DataLake,rm_logs,Alert aggregation
+EMEA,SYS02,ReportingApp,crm_trade,SYS08,SIEMSystem,ai_trade,Enrichment with CRM data
+Global,SYS06,CRMSystem,ai_features,SYS08,SIEMSystem,siem_entries,FX rate mapping
+LATAM,SYS02,ReportingApp,rm_logs,SYS04,AIModelStore,an_ledger,Data deduplication
+NAM,SYS05,DataWarehouse,an_trade,SYS00,Oracle_GL,an_events,Threat scoring algorithm
+NAM,SYS08,SIEMSystem,crm_rates,SYS04,AIModelStore,crm_entries,Alert aggregation
+NAM,SYS04,AIModelStore,an_clients,SYS00,Oracle_GL,rm_balance,Pivot transformation
+APAC,SYS05,DataWarehouse,rm_entries,SYS03,AnalyticsApp,crm_entries,Currency conversion
+NAM,SYS02,ReportingApp,siem_rates,SYS09,ThreatIntel,crm_rates,Pivot transformation
+EMEA,SYS04,AIModelStore,rpt_entries,SYS03,AnalyticsApp,gl_features,Enrichment with CRM data
+LATAM,SYS08,SIEMSystem,rpt_trade,SYS02,ReportingApp,ti_alerts,Pivot transformation
+EMEA,SYS02,ReportingApp,ai_rates,SYS06,CRMSystem,rm_ledger,Threat scoring algorithm
+NAM,SYS00,Oracle_GL,dl_clients,SYS01,RiskStore,ai_clients,Data deduplication
+LATAM,SYS04,AIModelStore,ti_logs,SYS03,AnalyticsApp,dw_balance,Data deduplication
+Global,SYS04,AIModelStore,rm_features,SYS07,DataLake,ai_clients,Data deduplication
+NAM,SYS02,ReportingApp,rm_logs,SYS07,DataLake,rm_clients,Data type normalization
+EMEA,SYS00,Oracle_GL,ai_logs,SYS06,CRMSystem,dl_ledger,Feature engineering
+APAC,SYS07,DataLake,ai_features,SYS03,AnalyticsApp,ti_logs,FX rate mapping
+NAM,SYS01,RiskStore,siem_rates,SYS03,AnalyticsApp,dw_rates,Outlier removal
+NAM,SYS03,AnalyticsApp,dl_balance,SYS08,SIEMSystem,gl_features,Client segmentation
+APAC,SYS03,AnalyticsApp,dl_features,SYS00,Oracle_GL,siem_trade,Data deduplication
+LATAM,SYS05,DataWarehouse,crm_logs,SYS01,RiskStore,dl_events,Currency conversion
+Global,SYS04,AIModelStore,rm_entries,SYS09,ThreatIntel,an_ledger,Enrichment with CRM data
+Global,SYS05,DataWarehouse,crm_features,SYS04,AIModelStore,dw_events,Threat scoring algorithm
+Global,SYS04,AIModelStore,ti_logs,SYS07,DataLake,gl_events,Anomaly detection
+EMEA,SYS00,Oracle_GL,crm_events,SYS02,ReportingApp,siem_rates,Summation
+LATAM,SYS01,RiskStore,an_clients,SYS03,AnalyticsApp,rm_entries,Currency conversion
+EMEA,SYS03,AnalyticsApp,dw_logs,SYS08,SIEMSystem,ai_logs,Data type normalization
+EMEA,SYS03,AnalyticsApp,an_rates,SYS09,ThreatIntel,dw_events,Client segmentation
+NAM,SYS07,DataLake,an_features,SYS03,AnalyticsApp,ti_rates,Enrichment with CRM data
+NAM,SYS06,CRMSystem,ti_events,SYS00,Oracle_GL,crm_events,Outlier removal
+NAM,SYS08,SIEMSystem,gl_alerts,SYS05,DataWarehouse,rm_alerts,Data type normalization
+APAC,SYS06,CRMSystem,crm_clients,SYS00,Oracle_GL,ai_clients,Anomaly detection
+LATAM,SYS00,Oracle_GL,an_trade,SYS03,AnalyticsApp,ti_ledger,Alert aggregation
+EMEA,SYS05,DataWarehouse,rpt_logs,SYS06,CRMSystem,an_clients,Summation
+EMEA,SYS08,SIEMSystem,rpt_features,SYS06,CRMSystem,an_features,Feature engineering
+EMEA,SYS05,DataWarehouse,ti_rates,SYS08,SIEMSystem,crm_events,Data type normalization
+NAM,SYS03,AnalyticsApp,an_features,SYS00,Oracle_GL,rpt_trade,Currency conversion
+EMEA,SYS02,ReportingApp,rpt_entries,SYS07,DataLake,an_ledger,Feature engineering
+EMEA,SYS03,AnalyticsApp,siem_ledger,SYS07,DataLake,rm_clients,Enrichment with CRM data
+Global,SYS00,Oracle_GL,an_features,SYS05,DataWarehouse,ai_trade,Data deduplication
+EMEA,SYS06,CRMSystem,an_events,SYS02,ReportingApp,siem_trade,Enrichment with CRM data
+NAM,SYS06,CRMSystem,siem_clients,SYS09,ThreatIntel,siem_clients,Pivot transformation
+APAC,SYS05,DataWarehouse,siem_ledger,SYS08,SIEMSystem,rpt_rates,Threat scoring algorithm
+LATAM,SYS05,DataWarehouse,crm_features,SYS02,ReportingApp,rm_entries,Client segmentation
+LATAM,SYS00,Oracle_GL,siem_trade,SYS01,RiskStore,dl_trade,Currency conversion
+EMEA,SYS03,AnalyticsApp,crm_ledger,SYS04,AIModelStore,dw_balance,Threat scoring algorithm
+APAC,SYS06,CRMSystem,ai_trade,SYS03,AnalyticsApp,gl_events,Alert aggregation
+EMEA,SYS00,Oracle_GL,gl_clients,SYS07,DataLake,rpt_balance,Data deduplication
+APAC,SYS05,DataWarehouse,ti_clients,SYS04,AIModelStore,dw_alerts,Threat scoring algorithm
+APAC,SYS09,ThreatIntel,rm_features,SYS01,RiskStore,crm_logs,Log parsing & filtering
+APAC,SYS04,AIModelStore,ti_features,SYS05,DataWarehouse,gl_features,Data deduplication
+EMEA,SYS07,DataLake,ti_rates,SYS04,AIModelStore,rm_ledger,Currency conversion
+NAM,SYS02,ReportingApp,dw_logs,SYS01,RiskStore,rm_logs,Pivot transformation
+EMEA,SYS01,RiskStore,dl_entries,SYS02,ReportingApp,an_clients,Client segmentation
+NAM,SYS01,RiskStore,rpt_ledger,SYS00,Oracle_GL,siem_clients,Threat scoring algorithm
+LATAM,SYS06,CRMSystem,rpt_entries,SYS09,ThreatIntel,rpt_entries,Client segmentation
+LATAM,SYS09,ThreatIntel,dl_logs,SYS07,DataLake,ai_balance,Enrichment with CRM data
+EMEA,SYS04,AIModelStore,an_trade,SYS01,RiskStore,crm_trade,Pivot transformation
+LATAM,SYS09,ThreatIntel,crm_events,SYS03,AnalyticsApp,ti_alerts,Anomaly detection
+APAC,SYS06,CRMSystem,crm_logs,SYS03,AnalyticsApp,rpt_logs,Data type normalization
+EMEA,SYS05,DataWarehouse,ti_balance,SYS03,AnalyticsApp,an_ledger,Anomaly detection
+NAM,SYS02,ReportingApp,an_balance,SYS09,ThreatIntel,an_logs,Data deduplication
+APAC,SYS06,CRMSystem,ai_logs,SYS05,DataWarehouse,crm_trade,Data type normalization
+Global,SYS05,DataWarehouse,an_alerts,SYS06,CRMSystem,dw_logs,FX rate mapping
+LATAM,SYS04,AIModelStore,an_features,SYS01,RiskStore,ai_alerts,Enrichment with CRM data
+Global,SYS09,ThreatIntel,dl_balance,SYS04,AIModelStore,dw_rates,Outlier removal
+APAC,SYS00,Oracle_GL,crm_events,SYS03,AnalyticsApp,siem_features,Summation
+NAM,SYS06,CRMSystem,ai_features,SYS02,ReportingApp,an_ledger,Anomaly detection
+EMEA,SYS08,SIEMSystem,ai_rates,SYS02,ReportingApp,dl_entries,Alert aggregation
+NAM,SYS05,DataWarehouse,crm_events,SYS03,AnalyticsApp,gl_balance,Data type normalization
+Global,SYS00,Oracle_GL,rm_features,SYS03,AnalyticsApp,rpt_trade,Currency conversion
+APAC,SYS06,CRMSystem,ti_logs,SYS04,AIModelStore,dl_logs,FX rate mapping
+NAM,SYS03,AnalyticsApp,gl_trade,SYS00,Oracle_GL,dw_features,Client segmentation
+APAC,SYS02,ReportingApp,gl_clients,SYS03,AnalyticsApp,crm_balance,Summation
+Global,SYS02,ReportingApp,rpt_features,SYS03,AnalyticsApp,rpt_features,Summation
+Global,SYS02,ReportingApp,rm_balance,SYS09,ThreatIntel,dw_rates,Log parsing & filtering
+LATAM,SYS08,SIEMSystem,rpt_clients,SYS00,Oracle_GL,an_logs,Currency conversion
+Global,SYS03,AnalyticsApp,dw_rates,SYS09,ThreatIntel,an_clients,Currency conversion
+Global,SYS09,ThreatIntel,ai_entries,SYS05,DataWarehouse,rpt_entries,Currency conversion
+NAM,SYS02,ReportingApp,crm_entries,SYS09,ThreatIntel,rm_entries,Alert aggregation
+APAC,SYS03,AnalyticsApp,rm_clients,SYS02,ReportingApp,ti_rates,Threat scoring algorithm
+LATAM,SYS00,Oracle_GL,siem_events,SYS07,DataLake,crm_ledger,Alert aggregation
+EMEA,SYS06,CRMSystem,ai_entries,SYS08,SIEMSystem,gl_logs,Feature engineering
+Global,SYS07,DataLake,ti_balance,SYS04,AIModelStore,ai_balance,Pivot transformation
+APAC,SYS05,DataWarehouse,ti_rates,SYS09,ThreatIntel,rpt_trade,FX rate mapping
+LATAM,SYS00,Oracle_GL,rm_balance,SYS02,ReportingApp,ai_balance,Pivot transformation
+EMEA,SYS00,Oracle_GL,siem_entries,SYS03,AnalyticsApp,siem_clients,Data type normalization
+LATAM,SYS07,DataLake,ai_logs,SYS02,ReportingApp,gl_ledger,Outlier removal
+LATAM,SYS09,ThreatIntel,rm_events,SYS07,DataLake,crm_events,Outlier removal
+LATAM,SYS02,ReportingApp,ti_features,SYS07,DataLake,ti_rates,Pivot transformation
+NAM,SYS01,RiskStore,gl_trade,SYS00,Oracle_GL,siem_balance,Currency conversion
+LATAM,SYS02,ReportingApp,dw_clients,SYS09,ThreatIntel,ai_clients,Threat scoring algorithm
+Global,SYS00,Oracle_GL,rpt_ledger,SYS07,DataLake,crm_clients,Enrichment with CRM data
+EMEA,SYS02,ReportingApp,gl_clients,SYS04,AIModelStore,ai_clients,Currency conversion
+NAM,SYS03,AnalyticsApp,rpt_rates,SYS09,ThreatIntel,rpt_rates,Summation
+EMEA,SYS03,AnalyticsApp,an_ledger,SYS01,RiskStore,dl_balance,Anomaly detection
+NAM,SYS04,AIModelStore,crm_balance,SYS01,RiskStore,dl_trade,Data deduplication
+LATAM,SYS08,SIEMSystem,gl_logs,SYS09,ThreatIntel,rpt_clients,Anomaly detection
+NAM,SYS05,DataWarehouse,rm_features,SYS09,ThreatIntel,ai_balance,Pivot transformation
+NAM,SYS09,ThreatIntel,dw_entries,SYS04,AIModelStore,an_balance,Feature engineering
+APAC,SYS09,ThreatIntel,gl_balance,SYS06,CRMSystem,rm_ledger,Enrichment with CRM data
+LATAM,SYS02,ReportingApp,rpt_alerts,SYS09,ThreatIntel,siem_ledger,Data type normalization
+APAC,SYS09,ThreatIntel,ai_trade,SYS06,CRMSystem,gl_ledger,Enrichment with CRM data
+LATAM,SYS09,ThreatIntel,dw_trade,SYS05,DataWarehouse,dw_features,Outlier removal
+NAM,SYS08,SIEMSystem,ti_ledger,SYS09,ThreatIntel,gl_events,Enrichment with CRM data
+APAC,SYS09,ThreatIntel,gl_clients,SYS05,DataWarehouse,ti_features,Log parsing & filtering
+EMEA,SYS04,AIModelStore,ti_trade,SYS02,ReportingApp,gl_entries,Client segmentation
+EMEA,SYS04,AIModelStore,dw_entries,SYS05,DataWarehouse,ti_features,Log parsing & filtering
+NAM,SYS04,AIModelStore,ti_events,SYS06,CRMSystem,gl_events,Pivot transformation
+EMEA,SYS00,Oracle_GL,crm_balance,SYS06,CRMSystem,an_ledger,Log parsing & filtering
+NAM,SYS05,DataWarehouse,dl_features,SYS09,ThreatIntel,ti_rates,Log parsing & filtering
+Global,SYS03,AnalyticsApp,dl_entries,SYS04,AIModelStore,an_rates,FX rate mapping
+LATAM,SYS00,Oracle_GL,an_logs,SYS09,ThreatIntel,dw_rates,Anomaly detection
+LATAM,SYS05,DataWarehouse,an_events,SYS00,Oracle_GL,rpt_logs,Enrichment with CRM data
+EMEA,SYS04,AIModelStore,siem_trade,SYS03,AnalyticsApp,rm_clients,Enrichment with CRM data
+LATAM,SYS05,DataWarehouse,ai_ledger,SYS07,DataLake,rpt_rates,Log parsing & filtering
+EMEA,SYS02,ReportingApp,siem_trade,SYS03,AnalyticsApp,siem_entries,FX rate mapping
+EMEA,SYS07,DataLake,ai_ledger,SYS09,ThreatIntel,dw_clients,Data deduplication
+EMEA,SYS05,DataWarehouse,an_alerts,SYS00,Oracle_GL,ai_clients,Anomaly detection
+APAC,SYS01,RiskStore,dw_clients,SYS08,SIEMSystem,ti_trade,Outlier removal
+LATAM,SYS07,DataLake,gl_rates,SYS03,AnalyticsApp,rpt_events,Log parsing & filtering
+APAC,SYS04,AIModelStore,gl_clients,SYS08,SIEMSystem,ti_rates,Enrichment with CRM data
+APAC,SYS09,ThreatIntel,dw_clients,SYS01,RiskStore,ai_ledger,Currency conversion
+EMEA,SYS08,SIEMSystem,rpt_trade,SYS06,CRMSystem,dl_balance,Outlier removal
+Global,SYS01,RiskStore,ai_balance,SYS03,AnalyticsApp,an_clients,Data type normalization
+LATAM,SYS03,AnalyticsApp,siem_alerts,SYS04,AIModelStore,crm_trade,Currency conversion
+NAM,SYS01,RiskStore,siem_balance,SYS04,AIModelStore,dl_clients,Enrichment with CRM data
+NAM,SYS02,ReportingApp,rpt_alerts,SYS03,AnalyticsApp,gl_clients,Alert aggregation
+EMEA,SYS09,ThreatIntel,an_alerts,SYS05,DataWarehouse,dl_balance,Data deduplication
+Global,SYS09,ThreatIntel,dl_entries,SYS04,AIModelStore,ai_trade,Alert aggregation
+Global,SYS09,ThreatIntel,dl_alerts,SYS08,SIEMSystem,rm_alerts,Threat scoring algorithm
+Global,SYS00,Oracle_GL,rm_alerts,SYS03,AnalyticsApp,dw_alerts,Summation
+EMEA,SYS01,RiskStore,siem_alerts,SYS06,CRMSystem,crm_clients,Threat scoring algorithm
+Global,SYS07,DataLake,an_clients,SYS03,AnalyticsApp,dl_logs,Data deduplication
+NAM,SYS08,SIEMSystem,dw_clients,SYS03,AnalyticsApp,rpt_clients,Summation
+APAC,SYS01,RiskStore,dl_alerts,SYS02,ReportingApp,rpt_features,Currency conversion
+LATAM,SYS00,Oracle_GL,ai_balance,SYS08,SIEMSystem,ai_rates,Threat scoring algorithm
+APAC,SYS06,CRMSystem,an_clients,SYS04,AIModelStore,rm_alerts,Enrichment with CRM data
+NAM,SYS06,CRMSystem,dl_alerts,SYS00,Oracle_GL,rm_rates,Threat scoring algorithm
+EMEA,SYS09,ThreatIntel,dw_alerts,SYS08,SIEMSystem,an_logs,Client segmentation
+APAC,SYS03,AnalyticsApp,rpt_rates,SYS01,RiskStore,an_logs,Alert aggregation
+Global,SYS08,SIEMSystem,rm_clients,SYS07,DataLake,rm_logs,Summation
+Global,SYS07,DataLake,an_entries,SYS01,RiskStore,ai_alerts,Anomaly detection
+NAM,SYS06,CRMSystem,an_entries,SYS07,DataLake,siem_events,Data type normalization
+LATAM,SYS03,AnalyticsApp,an_trade,SYS06,CRMSystem,rpt_events,Data type normalization
+APAC,SYS04,AIModelStore,ai_entries,SYS00,Oracle_GL,crm_rates,Alert aggregation
+EMEA,SYS04,AIModelStore,rpt_ledger,SYS09,ThreatIntel,gl_ledger,FX rate mapping
+APAC,SYS05,DataWarehouse,crm_rates,SYS07,DataLake,ti_rates,Alert aggregation
+APAC,SYS00,Oracle_GL,siem_clients,SYS01,RiskStore,an_trade,Feature engineering
+EMEA,SYS05,DataWarehouse,gl_events,SYS00,Oracle_GL,an_alerts,Data deduplication
+LATAM,SYS02,ReportingApp,ti_alerts,SYS09,ThreatIntel,ai_trade,Data deduplication
+LATAM,SYS04,AIModelStore,crm_events,SYS06,CRMSystem,gl_entries,Data deduplication
+APAC,SYS09,ThreatIntel,dl_ledger,SYS08,SIEMSystem,ai_events,Currency conversion
+EMEA,SYS09,ThreatIntel,crm_rates,SYS05,DataWarehouse,dw_logs,Data type normalization
+APAC,SYS00,Oracle_GL,ti_rates,SYS04,AIModelStore,dw_events,Feature engineering
+LATAM,SYS02,ReportingApp,rpt_clients,SYS05,DataWarehouse,siem_clients,Threat scoring algorithm
+Global,SYS07,DataLake,crm_events,SYS00,Oracle_GL,dw_rates,Threat scoring algorithm
+EMEA,SYS02,ReportingApp,rpt_logs,SYS01,RiskStore,ai_rates,FX rate mapping
+EMEA,SYS03,AnalyticsApp,ti_balance,SYS05,DataWarehouse,dw_alerts,Feature engineering
+LATAM,SYS09,ThreatIntel,dl_events,SYS00,Oracle_GL,dl_events,Currency conversion
+APAC,SYS08,SIEMSystem,dw_events,SYS05,DataWarehouse,siem_features,Enrichment with CRM data
+Global,SYS02,ReportingApp,ti_features,SYS00,Oracle_GL,ti_features,Data deduplication
+LATAM,SYS03,AnalyticsApp,siem_ledger,SYS07,DataLake,rpt_rates,Client segmentation
+Global,SYS05,DataWarehouse,ai_rates,SYS09,ThreatIntel,rm_trade,Anomaly detection
+Global,SYS06,CRMSystem,an_logs,SYS03,AnalyticsApp,rm_rates,Data type normalization
+APAC,SYS02,ReportingApp,dl_alerts,SYS01,RiskStore,ti_alerts,Log parsing & filtering
+LATAM,SYS04,AIModelStore,rpt_features,SYS01,RiskStore,dw_rates,Client segmentation
+EMEA,SYS03,AnalyticsApp,an_trade,SYS02,ReportingApp,gl_balance,Log parsing & filtering
+Global,SYS00,Oracle_GL,dw_features,SYS05,DataWarehouse,an_logs,Anomaly detection
+LATAM,SYS04,AIModelStore,an_balance,SYS00,Oracle_GL,dl_alerts,Data deduplication
+APAC,SYS02,ReportingApp,rpt_features,SYS07,DataLake,an_entries,FX rate mapping
+Global,SYS00,Oracle_GL,dl_entries,SYS07,DataLake,ti_ledger,Pivot transformation
+NAM,SYS00,Oracle_GL,gl_trade,SYS07,DataLake,rm_features,Data type normalization
+Global,SYS08,SIEMSystem,rm_ledger,SYS03,AnalyticsApp,gl_logs,Summation
+Global,SYS07,DataLake,ai_entries,SYS01,RiskStore,dl_logs,Pivot transformation
+Global,SYS01,RiskStore,siem_clients,SYS04,AIModelStore,ai_logs,Enrichment with CRM data
+EMEA,SYS03,AnalyticsApp,dw_rates,SYS07,DataLake,crm_logs,Pivot transformation
+LATAM,SYS04,AIModelStore,siem_clients,SYS03,AnalyticsApp,rm_clients,Threat scoring algorithm
+NAM,SYS09,ThreatIntel,dl_alerts,SYS08,SIEMSystem,ai_ledger,Alert aggregation
+EMEA,SYS01,RiskStore,an_events,SYS03,AnalyticsApp,rm_alerts,Currency conversion
+Global,SYS05,DataWarehouse,dl_clients,SYS04,AIModelStore,rm_trade,Data deduplication
+NAM,SYS09,ThreatIntel,ai_ledger,SYS03,AnalyticsApp,ti_entries,Currency conversion
+Global,SYS01,RiskStore,dw_logs,SYS05,DataWarehouse,dl_entries,Threat scoring algorithm
+APAC,SYS03,AnalyticsApp,siem_features,SYS02,ReportingApp,crm_trade,Data deduplication
+APAC,SYS00,Oracle_GL,siem_trade,SYS09,ThreatIntel,rpt_alerts,Alert aggregation
+Global,SYS04,AIModelStore,ai_trade,SYS03,AnalyticsApp,ti_balance,Anomaly detection
+Global,SYS01,RiskStore,rpt_trade,SYS09,ThreatIntel,siem_balance,Alert aggregation
+Global,SYS07,DataLake,gl_logs,SYS04,AIModelStore,an_clients,Data type normalization
+APAC,SYS04,AIModelStore,ai_trade,SYS09,ThreatIntel,rpt_alerts,Pivot transformation
+APAC,SYS07,DataLake,dw_alerts,SYS02,ReportingApp,dl_alerts,Currency conversion
+EMEA,SYS07,DataLake,rpt_logs,SYS00,Oracle_GL,ti_balance,Threat scoring algorithm
+APAC,SYS01,RiskStore,crm_ledger,SYS04,AIModelStore,siem_ledger,Client segmentation
+Global,SYS09,ThreatIntel,ti_logs,SYS04,AIModelStore,an_entries,Anomaly detection
+NAM,SYS04,AIModelStore,ai_logs,SYS08,SIEMSystem,crm_alerts,Outlier removal
+LATAM,SYS05,DataWarehouse,an_entries,SYS00,Oracle_GL,rm_alerts,Outlier removal
+LATAM,SYS04,AIModelStore,ti_alerts,SYS00,Oracle_GL,ti_clients,Threat scoring algorithm
+APAC,SYS09,ThreatIntel,gl_balance,SYS02,ReportingApp,siem_logs,Data deduplication
+NAM,SYS03,AnalyticsApp,ti_clients,SYS01,RiskStore,crm_trade,Data type normalization
+NAM,SYS08,SIEMSystem,siem_events,SYS07,DataLake,ai_ledger,Alert aggregation
+NAM,SYS09,ThreatIntel,siem_logs,SYS01,RiskStore,siem_events,Anomaly detection
+EMEA,SYS01,RiskStore,rm_ledger,SYS04,AIModelStore,an_ledger,Data deduplication
+LATAM,SYS08,SIEMSystem,an_logs,SYS04,AIModelStore,crm_balance,Log parsing & filtering
+APAC,SYS03,AnalyticsApp,ti_trade,SYS05,DataWarehouse,siem_ledger,Enrichment with CRM data
+Global,SYS05,DataWarehouse,ai_alerts,SYS06,CRMSystem,crm_balance,Currency conversion
+NAM,SYS02,ReportingApp,ai_trade,SYS07,DataLake,dw_balance,Client segmentation
+EMEA,SYS01,RiskStore,ti_entries,SYS07,DataLake,dw_features,Enrichment with CRM data
+Global,SYS02,ReportingApp,crm_features,SYS09,ThreatIntel,dl_rates,Enrichment with CRM data
+Global,SYS07,DataLake,an_clients,SYS06,CRMSystem,siem_entries,Log parsing & filtering
+APAC,SYS00,Oracle_GL,ai_ledger,SYS04,AIModelStore,gl_trade,Log parsing & filtering
+Global,SYS08,SIEMSystem,ai_balance,SYS09,ThreatIntel,an_trade,Enrichment with CRM data
+NAM,SYS09,ThreatIntel,gl_clients,SYS04,AIModelStore,ti_balance,Summation
+APAC,SYS03,AnalyticsApp,ai_trade,SYS06,CRMSystem,ti_features,Log parsing & filtering
+Global,SYS06,CRMSystem,crm_rates,SYS03,AnalyticsApp,dl_ledger,Alert aggregation
+NAM,SYS05,DataWarehouse,gl_entries,SYS07,DataLake,rpt_ledger,Enrichment with CRM data
+LATAM,SYS03,AnalyticsApp,dw_logs,SYS02,ReportingApp,gl_ledger,Data type normalization
+LATAM,SYS06,CRMSystem,dw_clients,SYS07,DataLake,crm_entries,Pivot transformation
+APAC,SYS06,CRMSystem,crm_logs,SYS03,AnalyticsApp,rm_logs,Anomaly detection
+LATAM,SYS02,ReportingApp,ti_trade,SYS05,DataWarehouse,rm_logs,Currency conversion
+APAC,SYS05,DataWarehouse,ti_trade,SYS09,ThreatIntel,crm_rates,Threat scoring algorithm
+NAM,SYS02,ReportingApp,rpt_clients,SYS06,CRMSystem,dl_balance,Threat scoring algorithm
+EMEA,SYS05,DataWarehouse,an_ledger,SYS09,ThreatIntel,gl_logs,Summation
+APAC,SYS08,SIEMSystem,rm_events,SYS05,DataWarehouse,an_clients,Summation
+NAM,SYS09,ThreatIntel,crm_features,SYS03,AnalyticsApp,an_entries,FX rate mapping
+Global,SYS07,DataLake,rm_entries,SYS06,CRMSystem,ai_alerts,Enrichment with CRM data
+LATAM,SYS08,SIEMSystem,an_ledger,SYS07,DataLake,rm_balance,Alert aggregation
+APAC,SYS01,RiskStore,ai_logs,SYS05,DataWarehouse,dw_trade,Client segmentation
+APAC,SYS03,AnalyticsApp,dl_rates,SYS05,DataWarehouse,siem_events,Log parsing & filtering
+APAC,SYS06,CRMSystem,ai_logs,SYS08,SIEMSystem,crm_rates,Feature engineering
+EMEA,SYS06,CRMSystem,crm_balance,SYS07,DataLake,gl_alerts,Outlier removal
+LATAM,SYS08,SIEMSystem,crm_balance,SYS01,RiskStore,an_rates,Pivot transformation
+Global,SYS00,Oracle_GL,gl_clients,SYS04,AIModelStore,an_features,Client segmentation
+LATAM,SYS07,DataLake,ti_clients,SYS06,CRMSystem,rm_features,Pivot transformation
+NAM,SYS00,Oracle_GL,gl_events,SYS03,AnalyticsApp,an_features,Log parsing & filtering
+LATAM,SYS07,DataLake,rpt_entries,SYS08,SIEMSystem,ai_events,Pivot transformation
+NAM,SYS00,Oracle_GL,siem_rates,SYS02,ReportingApp,rpt_alerts,Feature engineering
+EMEA,SYS08,SIEMSystem,rm_ledger,SYS03,AnalyticsApp,gl_trade,Data type normalization
+LATAM,SYS06,CRMSystem,an_entries,SYS04,AIModelStore,ti_trade,Data type normalization
+EMEA,SYS07,DataLake,gl_trade,SYS03,AnalyticsApp,crm_ledger,Anomaly detection
+NAM,SYS01,RiskStore,siem_clients,SYS08,SIEMSystem,rpt_entries,FX rate mapping
+Global,SYS06,CRMSystem,gl_logs,SYS01,RiskStore,rpt_trade,Enrichment with CRM data
+Global,SYS01,RiskStore,rpt_rates,SYS05,DataWarehouse,rm_rates,Feature engineering
+APAC,SYS07,DataLake,ti_logs,SYS06,CRMSystem,ai_features,Outlier removal
+NAM,SYS04,AIModelStore,ai_clients,SYS03,AnalyticsApp,an_alerts,Data deduplication
+NAM,SYS02,ReportingApp,dw_ledger,SYS06,CRMSystem,rm_features,Currency conversion
+Global,SYS05,DataWarehouse,rm_features,SYS01,RiskStore,ti_features,Data deduplication
+LATAM,SYS03,AnalyticsApp,ai_entries,SYS07,DataLake,dl_ledger,Client segmentation
+APAC,SYS09,ThreatIntel,siem_entries,SYS07,DataLake,crm_logs,Enrichment with CRM data
+NAM,SYS06,CRMSystem,siem_features,SYS00,Oracle_GL,dw_logs,Outlier removal
+APAC,SYS00,Oracle_GL,ai_features,SYS07,DataLake,gl_features,Summation
+APAC,SYS01,RiskStore,dl_trade,SYS03,AnalyticsApp,an_logs,Outlier removal
+LATAM,SYS03,AnalyticsApp,an_trade,SYS01,RiskStore,siem_logs,Currency conversion
+EMEA,SYS07,DataLake,rpt_rates,SYS02,ReportingApp,gl_ledger,Pivot transformation
+Global,SYS06,CRMSystem,rpt_entries,SYS04,AIModelStore,ai_ledger,Client segmentation
+APAC,SYS09,ThreatIntel,dw_logs,SYS05,DataWarehouse,rpt_trade,Pivot transformation
+Global,SYS00,Oracle_GL,ti_rates,SYS02,ReportingApp,siem_trade,Client segmentation
+LATAM,SYS07,DataLake,an_clients,SYS05,DataWarehouse,dw_balance,Pivot transformation
+LATAM,SYS06,CRMSystem,gl_logs,SYS00,Oracle_GL,dw_entries,Anomaly detection
+LATAM,SYS03,AnalyticsApp,dw_logs,SYS02,ReportingApp,dw_alerts,Enrichment with CRM data
+Global,SYS07,DataLake,dl_trade,SYS04,AIModelStore,rm_balance,Anomaly detection
+APAC,SYS00,Oracle_GL,ti_balance,SYS07,DataLake,ai_alerts,Data type normalization
+NAM,SYS07,DataLake,ai_ledger,SYS08,SIEMSystem,dl_logs,Pivot transformation
+Global,SYS05,DataWarehouse,rpt_ledger,SYS03,AnalyticsApp,siem_trade,Data deduplication
+EMEA,SYS08,SIEMSystem,dl_logs,SYS01,RiskStore,rm_entries,Data type normalization
+NAM,SYS05,DataWarehouse,ti_balance,SYS02,ReportingApp,siem_features,Data type normalization
+Global,SYS05,DataWarehouse,an_rates,SYS06,CRMSystem,an_rates,Data type normalization
+NAM,SYS01,RiskStore,rpt_features,SYS08,SIEMSystem,rm_entries,Enrichment with CRM data
+APAC,SYS03,AnalyticsApp,dw_alerts,SYS05,DataWarehouse,rm_logs,Pivot transformation
+LATAM,SYS09,ThreatIntel,ai_trade,SYS02,ReportingApp,dw_ledger,Summation
+EMEA,SYS08,SIEMSystem,dw_balance,SYS03,AnalyticsApp,rm_logs,Data deduplication
+NAM,SYS01,RiskStore,crm_logs,SYS02,ReportingApp,dl_alerts,Currency conversion
+Global,SYS06,CRMSystem,ai_features,SYS03,AnalyticsApp,siem_clients,Log parsing & filtering
+NAM,SYS09,ThreatIntel,ti_trade,SYS05,DataWarehouse,rpt_clients,Log parsing & filtering
+EMEA,SYS05,DataWarehouse,rm_trade,SYS07,DataLake,ti_events,Data deduplication
+Global,SYS03,AnalyticsApp,ai_events,SYS04,AIModelStore,ti_rates,Client segmentation
+EMEA,SYS01,RiskStore,dl_logs,SYS04,AIModelStore,rpt_rates,Pivot transformation
+LATAM,SYS03,AnalyticsApp,an_entries,SYS01,RiskStore,siem_entries,FX rate mapping
+Global,SYS09,ThreatIntel,ai_rates,SYS05,DataWarehouse,crm_trade,Outlier removal
+NAM,SYS05,DataWarehouse,rm_clients,SYS08,SIEMSystem,an_logs,Pivot transformation
+NAM,SYS07,DataLake,siem_entries,SYS04,AIModelStore,gl_trade,Enrichment with CRM data
+NAM,SYS01,RiskStore,siem_events,SYS08,SIEMSystem,crm_features,Feature engineering
+Global,SYS06,CRMSystem,ai_events,SYS04,AIModelStore,gl_rates,Log parsing & filtering
+NAM,SYS04,AIModelStore,ti_ledger,SYS00,Oracle_GL,siem_rates,Client segmentation
+APAC,SYS00,Oracle_GL,siem_logs,SYS01,RiskStore,ti_clients,Threat scoring algorithm
+Global,SYS05,DataWarehouse,dl_logs,SYS01,RiskStore,gl_balance,Enrichment with CRM data
+Global,SYS09,ThreatIntel,an_trade,SYS05,DataWarehouse,rpt_features,Enrichment with CRM data
+EMEA,SYS00,Oracle_GL,ti_clients,SYS03,AnalyticsApp,gl_logs,Alert aggregation
+NAM,SYS02,ReportingApp,ai_logs,SYS09,ThreatIntel,dw_features,Summation
+Global,SYS04,AIModelStore,rm_trade,SYS00,Oracle_GL,ti_events,Alert aggregation
+EMEA,SYS02,ReportingApp,ai_entries,SYS04,AIModelStore,rpt_entries,Currency conversion
+APAC,SYS09,ThreatIntel,an_trade,SYS06,CRMSystem,siem_clients,Alert aggregation
+APAC,SYS04,AIModelStore,crm_rates,SYS08,SIEMSystem,dl_features,Enrichment with CRM data
+NAM,SYS05,DataWarehouse,crm_ledger,SYS06,CRMSystem,an_clients,Data type normalization
+NAM,SYS01,RiskStore,siem_events,SYS06,CRMSystem,dw_features,Data deduplication
+APAC,SYS00,Oracle_GL,siem_balance,SYS06,CRMSystem,ti_ledger,Currency conversion
+LATAM,SYS03,AnalyticsApp,ti_features,SYS06,CRMSystem,an_alerts,Anomaly detection
+Global,SYS00,Oracle_GL,gl_logs,SYS02,ReportingApp,dw_alerts,Client segmentation
+LATAM,SYS01,RiskStore,rpt_features,SYS00,Oracle_GL,rm_rates,Threat scoring algorithm
+NAM,SYS04,AIModelStore,ai_rates,SYS03,AnalyticsApp,rpt_entries,Feature engineering
+NAM,SYS07,DataLake,siem_alerts,SYS06,CRMSystem,ai_entries,Data deduplication
+NAM,SYS02,ReportingApp,dl_entries,SYS08,SIEMSystem,siem_rates,Enrichment with CRM data

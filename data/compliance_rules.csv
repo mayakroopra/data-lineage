@@ -1,0 +1,26 @@
+Rule_ID,Description,Affected_System_ID
+R001,Only authorized systems can access customer data,SYS07
+R002,Access to production systems must be restricted,SYS05
+R003,All changes to data must be version controlled,SYS07
+R004,Regular training on data privacy must be conducted,SYS02
+R005,Compliance with AML regulations is mandatory,SYS04
+R006,All transformations must be audited,SYS02
+R007,Regular security assessments must be performed,SYS00
+R008,All data transfers must be logged,SYS07
+R009,Data retention must comply with GDPR,SYS08
+R010,Access logs must be maintained for 6 months,SYS04
+R011,Regular training on data privacy must be conducted,SYS08
+R012,Customer data must be encrypted before transfer,SYS07
+R013,Data retention must comply with GDPR,SYS03
+R014,Sensitive data must be anonymized in reports,SYS06
+R015,Loan origination must log all validations,SYS05
+R016,All data transfers must be logged,SYS07
+R017,All data transfers must be logged,SYS08
+R018,Access logs must be maintained for 6 months,SYS04
+R019,Regular training on data privacy must be conducted,SYS02
+R020,Regular training on data privacy must be conducted,SYS01
+R021,All data transfers must be logged,SYS00
+R022,Regular security assessments must be performed,SYS07
+R023,All changes to data must be version controlled,SYS02
+R024,Access to production systems must be restricted,SYS05
+R025,Access logs must be maintained for 6 months,SYS01
